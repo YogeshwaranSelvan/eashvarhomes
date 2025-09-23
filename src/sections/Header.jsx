@@ -37,17 +37,18 @@ const Header = () => {
       </ul>
 
       <HashLink
-  to="/#contact"
-  smooth
-  scroll={(el) => {
-    const yOffset = -80;
-    const y = el.getBoundingClientRect().top + window.pageYOffset + yOffset;
-    window.scrollTo({ top: y, behavior: "smooth" });
-  }}
-  className="bg-yellow-500 hover:bg-black hover:text-white text-black px-10 py-3 rounded-full font-semibold transform hover:scale-105 transition-transform duration-300 cursor-pointer md:flex hidden"
->
-  REACH US
-</HashLink>
+        to="/#contact"
+        smooth
+        scroll={(el) => {
+          const yOffset = -80;
+          const y =
+            el.getBoundingClientRect().top + window.pageYOffset + yOffset;
+          window.scrollTo({ top: y, behavior: "smooth" });
+        }}
+        className="bg-yellow-500 hover:bg-black hover:text-white text-black px-10 py-3 rounded-full font-semibold transform hover:scale-105 transition-transform duration-300 cursor-pointer md:flex hidden"
+      >
+        REACH US
+      </HashLink>
 
       {/* Mobile Menu */}
       <div
