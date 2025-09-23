@@ -1,6 +1,7 @@
 import React from 'react'
 import { motion } from 'framer-motion'
 import { slideUpVariants, zoomInVariants } from './animation'
+import { Link } from "react-router-dom";
 
 
 const About = () => {
@@ -43,7 +44,7 @@ const About = () => {
           variants={zoomInVariants}
           className='bg-yellow-500 hover:bg-white hover:text-black px-10 py-3 rounded-lg text-black font-bold'
         >
-          READ MORE
+          <Link to="/about">READ MORE</Link>
         </motion.button>
       </motion.div>
     </div>
