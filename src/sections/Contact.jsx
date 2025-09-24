@@ -73,7 +73,7 @@ const Contact = () => {
                 <a href="https://www.linkedin.com/in/yogeshwaran-selvan-b736921bb" target='blank' className='text-foreground/60 hover:text-foreground/80'>
                 <img src={linkedin} alt="" className='h-6 w-6'/></a>
 
-                <a href="https://www.instagram.com/yogesh_yo___" target='blank' className='text-foreground/60 hover:text-foreground/80'>
+                <a href="https://www.instagram.com/eashvar_homes/" target='blank' className='text-foreground/60 hover:text-foreground/80'>
                 <img src={instagram} alt="" className='h-6 w-6'/></a>
 
                 <a href="" target='blank' className='text-foreground/60 hover:text-foreground/80'>
